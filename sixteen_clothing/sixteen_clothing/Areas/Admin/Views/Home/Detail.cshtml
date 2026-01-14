@@ -1,0 +1,32 @@
+﻿@using sixteen_clothing.Models
+@model Product
+
+<h4 class="mb-3">Product Detail</h4>
+
+<table class="table table-bordered">
+    <tr>
+        <th style="width:200px">ID</th>
+        <td>@Model.Id</td>
+    </tr>
+    <tr>
+        <th>Title</th>
+        <td>@Model.Title</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>@Model.Description</td>
+    </tr>
+    <tr>
+        <th>Price</th>
+        <td><strong>$@Model.Price</strong></td>
+    </tr>
+    <tr>
+        <th>Image</th>
+        <td>
+            <img src="~/admin/images/@Model.ImagePath"
+                 style="width:150px;border-radius:8px" />
+        </td>
+    </tr>
+</table>
+
+<a asp-action="Table" class="btn btn-secondary mt-3">⬅ Back to list</a>
